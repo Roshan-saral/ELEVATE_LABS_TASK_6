@@ -1,0 +1,37 @@
+Web App Deployment using Terraform and AWS S3
+🚀 Steps to Deploy
+
+Initialize Terraform:
+Create a main.tf file defining the AWS provider and S3 bucket resources.
+Run
+
+terraform init
+
+
+to set up Terraform.
+
+Define S3 Bucket for Hosting:
+In Terraform, create:
+
+An S3 bucket for storing website files (HTML, CSS, JS).
+
+A website configuration block for static hosting (index.html, error.html).
+
+Upload Website Files:
+Add files (like index.html) to the bucket either via Terraform (aws_s3_object) or manually through the AWS Console.
+
+Apply the Configuration:
+Run
+
+terraform apply
+
+
+Terraform automatically creates and configures all AWS resources.
+
+Access the Deployed URL:
+After apply, get the S3 website endpoint and open it in a browser — your app is now live!
+
+Feature	Reason
+Terraform	Automates cloud resource creation; infrastructure as code (IaC); ensures repeatability and version control.
+S3	Simple, cost-effective, and scalable static website hosting — no need for servers.
+Combination Benefit	Together, they provide an automated, serverless, and reproducible way to host static web apps efficiently.

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CloudNova Hosting</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1 class="fade-in">CloudNova 🚀</h1>
+    <p class="slide-in">Fast. Secure. Scalable Hosting for Everyone.</p>
+    <button id="contactBtn">Get in Touch</button>
+  </header>
+
+  <section class="pricing">
+    <h2>Plans & Pricing</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Starter</h3>
+        <p>$5/month</p>
+        <ul>
+          <li>1 Website</li>
+          <li>10GB Storage</li>
+          <li>Email Support</li>
+        </ul>
+        <button>Choose</button>
+      </div>
+      <div class="card featured">
+        <h3>Pro</h3>
+        <p>$15/month</p>
+        <ul>
+          <li>10 Websites</li>
+          <li>100GB Storage</li>
+          <li>Priority Support</li>
+        </ul>
+        <button>Choose</button>
+      </div>
+      <div class="card">
+        <h3>Enterprise</h3>
+        <p>$30/month</p>
+        <ul>
+          <li>Unlimited Sites</li>
+          <li>1TB Storage</li>
+          <li>24/7 Support</li>
+        </ul>
+        <button>Choose</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="popup" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 CloudNova Hosting. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const modal = document.getElementById("popup");
+    const btn = document.getElementById("contactBtn");
+    const span = document.querySelector(".close");
+
+    btn.onclick = () => modal.style.display = "block";
+    span.onclick = () => modal.style.display = "none";
+    window.onclick = (e) => {
+      if (e.target == modal) modal.style.display = "none";
+    };
+  </script>
+</body>
+</html>
